@@ -1,0 +1,24 @@
+# Simple CLI Image Editor
+
+A small command-line script to apply basic filters to images using Python and Pillow. Built as a quick project to practice manual pixel manipulation and interactive terminal loops.
+
+## Features
+
+* **Grayscale:** Converts the image to black and white.
+* **Invert Colors:** Flips the image colors.
+* **Channel Scale:** Changes the value of a specific color channel (R, G, B, or A) pixel by pixel.
+* **Interactive CLI:** A simple `while` loop interface that lets you apply multiple filters and save the file with a custom name when exiting. It supports file path autocompletion using the `Tab` key.
+
+## Files
+
+* `image_filters.py` — Contains the actual filter functions and loop logic.
+* `main.py` — Runs the terminal menu, handles user inputs, and saves the file.
+
+## Setup & Running
+
+### Prerequisites
+
+You only need Python 3 and Pillow installed:
+
+```bash
+pip install Pillow
